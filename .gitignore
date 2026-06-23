@@ -1,0 +1,6 @@
+systems.json
+*.xlam
+*.xlsm
+*.xlsx
+.DS_Store
+Thumbs.db
